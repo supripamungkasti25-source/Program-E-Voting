@@ -1,0 +1,16 @@
+[
+    {
+        "id": "PM001",
+        "nama": "Angga maulana",
+        "jurusan": "Teknik pencoblosan",
+        "sudah_memilih": true,
+        "pilihan_calon": "CL002"
+    },
+    {
+        "id": "PM002",
+        "nama": "Kuliat pribadi",
+        "jurusan": "Perkebunan",
+        "sudah_memilih": false,
+        "pilihan_calon": null
+    }
+]

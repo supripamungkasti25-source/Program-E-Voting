@@ -1,0 +1,14 @@
+[
+    {
+        "id": "CL001",
+        "nama": "Giang lahat",
+        "visi": "Membangun indonesia ke jalan yang benar",
+        "jumlah_suara": 0
+    },
+    {
+        "id": "CL002",
+        "nama": "Duti kemanusiaan",
+        "visi": "Kau aja yang gelap",
+        "jumlah_suara": 1
+    }
+]
